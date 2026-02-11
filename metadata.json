@@ -1,0 +1,8 @@
+{
+  "name": "CityGuide AR",
+  "description": "An immersive photo tourism app that identifies landmarks, fetches real-time history via Google Search, and provides narrated AI tours.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
